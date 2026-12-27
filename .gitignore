@@ -2,7 +2,15 @@
 *.session
 *.session-journal
 downloads/
-output/
+output/*
+!output/*/
+output/*/*
+!output/*/ocr/
+!output/*/ocr/**
+output/INSIGHT_AFCAT/ocr/diagrams/
+!output/*/text/
+!output/*/text/**
+!output/*/filtered_report.md
 __pycache__/
 *.py[cod]
 .venv/
